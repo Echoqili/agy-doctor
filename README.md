@@ -37,6 +37,12 @@ irm https://raw.githubusercontent.com/Echoqili/agy-doctor/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/Echoqili/agy-doctor/main/install.sh | sh
 ```
 
+**npm / npx** (no Git required — installs into `~/.gemini/config/plugins` and runs self-tests):
+```bash
+npx -y @echoqili/agy-doctor
+agy plugin enable agy-doctor
+```
+
 > **macOS note:** if launched from Dock/Finder, the GUI process may not include Homebrew/NVM's `node` on its `PATH`, so hooks silently do nothing. Start Antigravity from a terminal, or run `launchctl setenv PATH "/opt/homebrew/bin:/usr/local/bin:$PATH"` and restart. `agy-doctor` reports this as "Node.js GUI PATH".
 
 ## Usage

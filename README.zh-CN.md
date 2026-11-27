@@ -37,6 +37,12 @@ irm https://raw.githubusercontent.com/Echoqili/agy-doctor/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/Echoqili/agy-doctor/main/install.sh | sh
 ```
 
+**npm / npx**（无需 Git，安装到 `~/.gemini/config/plugins` 并自动跑自测）：
+```bash
+npx -y @echoqili/agy-doctor
+agy plugin enable agy-doctor
+```
+
 > **macOS 注意**：若从 Dock/Finder 启动客户端，GUI 进程的 PATH 里可能没有 Homebrew/NVM 的 `node`，钩子会静默失效。请从终端启动 Antigravity，或执行 `launchctl setenv PATH "/opt/homebrew/bin:/usr/local/bin:$PATH"` 后重启客户端。`agy-doctor` 会报告为“Node.js GUI PATH”。
 
 ## 使用方法

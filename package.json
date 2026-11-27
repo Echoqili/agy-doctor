@@ -1,0 +1,49 @@
+{
+  "name": "@echoqili/agy-doctor",
+  "version": "0.1.0",
+  "description": "One-command cross-platform diagnostics for Google Antigravity: catches overwritten localization, git worktreeConfig crashes, proxy/network mismatches, shell profile noise, and broken plugin manifests.",
+  "bin": {
+    "agy-doctor": "bin/install.mjs"
+  },
+  "files": [
+    "assets/",
+    "bin/",
+    "scripts/",
+    "skills/",
+    "plugin.json",
+    "hooks.json",
+    "CHANGELOG.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "install.sh",
+    "install.ps1"
+  ],
+  "scripts": {
+    "test": "node scripts/doctor.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "antigravity",
+    "diagnostics",
+    "doctor",
+    "health-check",
+    "proxy",
+    "localization"
+  ],
+  "author": {
+    "name": "Echoqili",
+    "url": "https://github.com/Echoqili"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Echoqili/agy-doctor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Echoqili/agy-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Echoqili/agy-doctor/issues"
+  }
+}
