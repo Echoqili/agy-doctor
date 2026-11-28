@@ -1,5 +1,4 @@
 {
-  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "agy-doctor",
   "displayName": "AGY Doctor",
   "version": "0.1.0",
@@ -11,8 +10,6 @@
   },
   "homepage": "https://github.com/Echoqili/agy-doctor",
   "repository": "https://github.com/Echoqili/agy-doctor",
-  "license": "MIT",
-  "keywords": ["diagnostics", "doctor", "health-check", "proxy", "localization"],
   "suggestedPrompts": [
     "Run a health check on Antigravity",
     "Agent keeps failing with terminated due to error, diagnose it",
