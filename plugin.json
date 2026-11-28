@@ -1,7 +1,7 @@
 {
   "name": "agy-doctor",
   "displayName": "AGY Doctor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One-command cross-platform diagnostics for Google Antigravity: catches overwritten localization, git worktreeConfig crashes, proxy/network mismatches, shell profile noise, and broken plugin manifests.",
   "logo": "assets/logo.svg",
   "author": {
